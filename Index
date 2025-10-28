@@ -1,0 +1,233 @@
+diff --git a/index.html b/index.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..db63ac79cee161b2049495c4c4470cdc0aa029cd
+--- /dev/null
++++ b/index.html
+@@ -0,0 +1,227 @@
++<!DOCTYPE html>
++<html lang="zh-Hans">
++<head>
++  <meta charset="UTF-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1.0">
++  <title>生命科学实验室 · 微信公众号排版示例</title>
++  <link rel="preconnect" href="https://fonts.googleapis.com">
++  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
++  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
++  <link rel="stylesheet" href="styles.css">
++</head>
++<body>
++  <div class="page">
++    <aside class="reading-progress" aria-hidden="true">
++      <div class="reading-progress__bar"></div>
++    </aside>
++
++    <header class="hero">
++      <div class="hero__badge">生物实验室特刊</div>
++      <h1 class="hero__title">探秘细胞的能量工厂</h1>
++      <p class="hero__subtitle">走进清晨7点半的实验室，感受科研人的节奏与激情</p>
++      <div class="hero__meta">
++        <span>2024年3月 · 生命科学研究中心</span>
++        <span>阅读时间 · 5分钟</span>
++      </div>
++    </header>
++
++    <nav class="toc" aria-label="文章目录">
++      <h2>今日导读</h2>
++      <ol>
++        <li><a href="#focus">实验亮点</a></li>
++        <li><a href="#workflow">实验室的一天</a></li>
++        <li><a href="#discoveries">最新成果</a></li>
++        <li><a href="#team">幕后团队</a></li>
++        <li><a href="#tips">阅读加餐</a></li>
++      </ol>
++    </nav>
++
++    <main class="content">
++      <section class="intro">
++        <p>随着春季课题进入冲刺阶段，我们的线粒体调控项目也迎来了关键节点。本期推文，将带你一同走进实验室，看看科研人如何在仪器声、培养皿与荧光显微镜中捕捉生命的微光。</p>
++        <div class="tags">
++          <span class="tag">#线粒体</span>
++          <span class="tag">#细胞代谢</span>
++          <span class="tag">#科研日常</span>
++        </div>
++      </section>
++
++      <section id="focus" class="highlight">
++        <h2>本周实验亮点</h2>
++        <div class="highlight__grid">
++          <article>
++            <h3>单细胞呼吸曲线</h3>
++            <p>通过实时荧光示踪，我们记录了120个细胞的呼吸波动。借助AI自动分析，生成的动力学曲线帮助我们锁定关键调节节点。</p>
++            <ul>
++              <li>实验时长：8小时</li>
++              <li>核心仪器：Seahorse XF 分析仪</li>
++              <li>数据量：3.2 GB</li>
++            </ul>
++          </article>
++          <article>
++            <h3>线粒体形态追踪</h3>
++            <p>利用超分辨成像，我们观察到高能状态下线粒体网络的动态变化，并成功捕捉到合并事件的完整流程。</p>
++            <ul>
++              <li>染色方案：MitoTracker™ Deep Red</li>
++              <li>采样频率：15 秒/帧</li>
++              <li>分析工具：ImageJ + 自研脚本</li>
++            </ul>
++          </article>
++          <article>
++            <h3>能量代谢干预测试</h3>
++            <p>首次应用新型小分子调控剂，对比实验组的ATP产量提升 27%，为后续动物实验奠定基础。</p>
++            <ul>
++              <li>实验组数：6 组</li>
++              <li>评价指标：ATP 含量、ROS 水平</li>
++              <li>下一步：小鼠模型验证</li>
++            </ul>
++          </article>
++        </div>
++      </section>
++
++      <section id="workflow" class="timeline">
++        <h2>实验室的一天</h2>
++        <div class="timeline__items">
++          <div class="timeline__item">
++            <time>07:30</time>
++            <div>
++              <h3>培养室开灯</h3>
++              <p>检查细胞状态，记录前夜培养的增殖情况，完成 CO₂ 培养箱参数校准。</p>
++            </div>
++          </div>
++          <div class="timeline__item">
++            <time>10:00</time>
++            <div>
++              <h3>采集荧光图像</h3>
++              <p>使用共聚焦显微镜拍摄线粒体网络，并实时与云端数据库同步。</p>
++            </div>
++          </div>
++          <div class="timeline__item">
++            <time>14:30</time>
++            <div>
++              <h3>数据分析讨论</h3>
++              <p>课题组小组会在线对比不同干预组的代谢曲线，评估下一步实验方案。</p>
++            </div>
++          </div>
++          <div class="timeline__item">
++            <time>21:00</time>
++            <div>
++              <h3>记录实验日志</h3>
++              <p>整理当日实验数据，完成ELN电子实验记录，并更新项目看板。</p>
++            </div>
++          </div>
++        </div>
++      </section>
++
++      <section id="discoveries" class="data">
++        <h2>最新阶段成果</h2>
++        <div class="data__cards">
++          <div class="data__card">
++            <strong>27<span>%</span></strong>
++            <p>新型调控剂对ATP产量的提升幅度</p>
++          </div>
++          <div class="data__card">
++            <strong>12<span>篇</span></strong>
++            <p>近期团队相关论文发表数量</p>
++          </div>
++          <div class="data__card">
++            <strong>4<span>项</span></strong>
++            <p>正在申请的技术专利</p>
++          </div>
++          <div class="data__card">
++            <strong>36<span>TB</span></strong>
++            <p>累计影像数据存储容量</p>
++          </div>
++        </div>
++        <blockquote>
++          “我们相信，理解线粒体的行为，就是解锁生命能量的关键密码。” —— 项目负责人 王晓宁 博士
++        </blockquote>
++      </section>
++
++      <section id="team" class="team">
++        <h2>幕后团队</h2>
++        <div class="team__list">
++          <article>
++            <h3>王晓宁 博士</h3>
++            <p>课题负责人，专注线粒体动力学研究。擅长利用多组学数据解析细胞能量调控。</p>
++          </article>
++          <article>
++            <h3>陈梓萌 博士后</h3>
++            <p>负责成像平台搭建，开发了用于实时追踪线粒体形态的AI模型。</p>
++          </article>
++          <article>
++            <h3>刘思雨 研究生</h3>
++            <p>主导小分子筛选实验，正在进行动物模型的前期准备。</p>
++          </article>
++          <article>
++            <h3>李川 技术员</h3>
++            <p>管理实验室仪器与样本库，确保每一次实验在最佳状态下进行。</p>
++          </article>
++        </div>
++      </section>
++
++      <section class="quote">
++        <div class="quote__badge">科研语录</div>
++        <p>“每一次荧光闪烁，都是细胞在诉说自己的故事。我们要做的，是耐心倾听。”</p>
++      </section>
++
++      <section id="tips" class="tips">
++        <h2>阅读加餐</h2>
++        <div class="tips__grid">
++          <div class="tips__item">
++            <h3>延伸阅读</h3>
++            <ul>
++              <li><span>Nature Reviews</span>：Mitochondrial dynamics in metabolic regulation</li>
++              <li><span>Cell Reports</span>：Live-cell imaging reveals mitochondrial fusion hotspots</li>
++            </ul>
++          </div>
++          <div class="tips__item">
++            <h3>实验室开放日</h3>
++            <p>欢迎预约4月线下开放日，亲自体验线粒体成像流程，感受科研现场。</p>
++            <button type="button">点击预约</button>
++          </div>
++          <div class="tips__item">
++            <h3>关注我们</h3>
++            <p>搜索微信公众号 <strong>BioLab Frontier</strong>，获取更多实验幕后故事与一线数据。</p>
++            <div class="qrcode-placeholder" aria-hidden="true">扫码关注</div>
++          </div>
++        </div>
++      </section>
++    </main>
++
++    <footer class="footer">
++      <p>感谢你的阅读，欢迎将这份推文分享给更多热爱生命科学的朋友。</p>
++      <p>© 2024 生命科学研究中心 · 微信公众号排版示例</p>
++    </footer>
++  </div>
++
++  <script>
++    document.body.classList.add('js-enabled');
++
++    const progressBar = document.querySelector('.reading-progress__bar');
++    const page = document.querySelector('.page');
++    const sections = document.querySelectorAll('section');
++
++    if ('IntersectionObserver' in window) {
++      const observer = new IntersectionObserver((entries) => {
++        entries.forEach(entry => {
++          if (entry.isIntersecting) {
++            entry.target.classList.add('reveal');
++          }
++        });
++      }, { threshold: 0.1 });
++
++      sections.forEach(section => observer.observe(section));
++    } else {
++      sections.forEach(section => section.classList.add('reveal'));
++    }
++
++    document.addEventListener('scroll', () => {
++      const scrollTop = window.scrollY;
++      const docHeight = page.scrollHeight - window.innerHeight;
++      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
++      progressBar.style.transform = `scaleY(${progress / 100})`;
++    });
++  </script>
++</body>
++</html>
